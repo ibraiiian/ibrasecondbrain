@@ -2,7 +2,7 @@
 
 > *"Otak kedua buat lo yang sering lupa atau kebanyakan ide!"*
 
-IbraBrain tuh aplikasi personal knowledge management yang gua bikin buat nyimpen semua hal penting - dari catetan, password, sampe dokumen kuliah atau kerjaan. Intinya, ini digital brain lo yang bisa diakses kapan aja, dimana aja.
+IbraBrain tuh aplikasi personal knowledge management yang gua bikin buat nyimpen semua hal penting, dari catetan sampe dokumen kuliah atau kerjaan. Intinya, ini digital brain lo yang bisa diakses kapan aja, dimana aja.
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?style=flat-square&logo=next.js)
 ![Firebase](https://img.shields.io/badge/Firebase-Auth%20%2B%20Firestore-orange?style=flat-square&logo=firebase)
@@ -14,7 +14,7 @@ IbraBrain tuh aplikasi personal knowledge management yang gua bikin buat nyimpen
 
 ### 📝 Notes & Passwords
 - Rich text editor pake TipTap (bisa bold, italic, list, dll)
-- Simpen password dengan toggle visibility
+- Simpen password dengan toggle visibility (**belum dienkripsi**, baca bagian Security dulu)
 - Auto-save, jadi lo ga perlu takut ilang
 
 ### 🎨 Creative Hub
@@ -29,8 +29,10 @@ IbraBrain tuh aplikasi personal knowledge management yang gua bikin buat nyimpen
 
 ### 🔐 Security
 - Login pake Google (OAuth)
-- Data lo aman di Firebase
-- Masing-masing user punya data sendiri
+- Catetan disimpan per user di Firestore
+- Aturan akses (Security Rules) belum ada di repo ini, jadi atur sendiri di Firebase Console biar tiap user cuma bisa buka datanya sendiri
+
+> ⚠️ **Jangan simpen password asli di sini.** Isi menu password masih kesimpen sebagai teks biasa di Firestore, jadi siapa pun yang punya akses ke database-nya bisa baca. Buat password beneran, pake password manager.
 
 ---
 
@@ -81,7 +83,7 @@ Buka [http://localhost:3000](http://localhost:3000) - login pake Google, langsun
 
 ## 📱 Screenshots
 
-*Coming soon - lagi males screenshot* 😅
+*Belum ada.*
 
 ---
 
